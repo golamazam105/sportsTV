@@ -20,9 +20,6 @@ http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 5)
 https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Premium OTT & Apps", Willow Cricket HD (Server 1)
-https://tvsen5.aynaott.com/willowhd/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Premium OTT & Apps", Willow Cricket HD (Server 2)
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Premium OTT & Apps", Willow Cricket HD (Server 1)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 
