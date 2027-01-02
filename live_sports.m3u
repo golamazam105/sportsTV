@@ -2,8 +2,8 @@
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports", PTV Sports Live (Server 1)
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Sports", Sky Sports Main Event (Server 1)
-http://94.130.33.171:8089/115/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Sports", Sky Sports Cricket HD (Server 1)
+http://15.204.22.117/stream/838/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 1)
 https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
@@ -12,12 +12,24 @@ https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 3)
-http://205.235.6.29:8000/play/a0xa/index.m3u8
+http://57.128.184.116:80/stream/729/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 4)
-http://181.78.79.131:8000/play/a0q9
+http://57.128.184.116/stream/730/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 5)
+http://57.128.184.116/stream/731/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 6)
+http://57.128.184.116/stream/732/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 7)
+http://205.235.6.29:8000/play/a0xa/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 8)
+http://181.78.79.131:8000/play/a0q9
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports", T Sports HD (Server 9)
 https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Premium OTT & Apps", Willow Cricket HD (Server 1)
